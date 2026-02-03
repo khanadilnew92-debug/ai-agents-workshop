@@ -105,3 +105,11 @@ The system will generate:
 3.  A final `.sqlite` database file.
 
 All outputs can be found in the `output/` directory with timestamped filenames.
+
+## Examples
+
+Looking for a starting point? The repository includes a complete example for a habit tracker app:
+
+- `examples/habit_tracker/requirements.md`
+- `examples/habit_tracker/design.md`
+- `examples/habit_tracker/schema.sql`
